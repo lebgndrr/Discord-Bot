@@ -22,3 +22,6 @@ Installation :
 
 ```bash
 pip install discord
+```
+```bash
+python bott.py
