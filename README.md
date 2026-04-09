@@ -23,5 +23,6 @@ Installation :
 ```bash
 pip install discord
 ```
+Lancement : 
 ```bash
 python bott.py
